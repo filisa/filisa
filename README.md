@@ -1,1 +1,6 @@
-<img width="250" height="250" alt="c84c3a379701f76bc6742bd807c026ef" src="https://github.com/user-attachments/assets/4582f418-35d2-47a4-935c-508301f622af" />
+Welcome to my page!
+
+My LinkedIn: https://www.linkedin.com/in/margarita-nikulina-b9619282/
+My portfolio: https://rita-est-burrito.netlify.app/
+
+I study in Hyper Island school to become a frontend developer. I would love to connect!
